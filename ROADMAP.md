@@ -1,3 +1,31 @@
+# Arpesa — Living roadmap
+
+**Reviewed:** 2026-12-06. Directional snapshot, not a delivery promise or authorization to execute. GitHub issues track actionable work; newer approved decisions supersede older proposals. Verify branch and implementation evidence before claiming completion.
+
+## Responsibility
+
+Middleware for persistent text-first roleplay worlds: generate on encounter, persist on creation, retrieve on relevance. Characters, narration and world canon remain independent of any particular frontend.
+
+## Current state
+
+Design-stage; living roadmap and one proof-of-concept issue, not a shipped engine.
+
+## Next direction
+
+Prototype narrator pane, fictional clock and ambient narration in SillyTavern with configurable inference (#1); keep world state outside the frontend. Resolve canon, time, memory and client contracts incrementally.
+
+## Open issue references
+
+- [#1 — POC: SillyTavern narrator pane, game clock, and unsolicited ambient narration](https://github.com/azwarners/Arpesa/issues/1)
+
+## Maintenance
+
+Update this overview when ownership, implementation status or direction changes. Keep the README concise, preserve detailed design documents, and mark superseded plans rather than silently treating them as current.
+
+---
+
+## Earlier detailed roadmap (retained for design context)
+
 # Arpesa — Living Design Roadmap (WIP)
 
 > **Status:** Working design notes, captured from exploratory discussions on November 17, 2026.
@@ -203,3 +231,4 @@ Keep each future issue small, independently testable, explicit about dependencie
 ---
 
 *This roadmap records an evolving direction, not an agreement that all proposed features must ship. Change it as experiments reveal better choices.*
+
